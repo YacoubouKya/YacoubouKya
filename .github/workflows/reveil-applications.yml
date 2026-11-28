@@ -1,0 +1,37 @@
+name: Réveil des applications Streamlit
+
+# Streamlit Community Cloud met une application en veille après 12 heures sans
+# visite : une visite toutes les 6 heures la garde disponible.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  reveil:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer Playwright
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Visiter les applications
+        run: python .github/scripts/reveil.py
+
+      # GitHub suspend les tâches programmées d'un dépôt sans activité depuis
+      # 60 jours ; cette étape les maintient actives sans créer de commit.
+      - name: Maintenir la tâche programmée active
+        if: github.event_name == 'schedule'
+        uses: liskin/gh-workflow-keepalive@v1
