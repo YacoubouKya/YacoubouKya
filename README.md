@@ -6,7 +6,6 @@ Master IMSA (ingénierie mathématique et sciences actuarielles), major de promo
 précédente : Groupe Pasteur Mutualité, Direction Actuariat (IARD, responsabilité civile médicale),
 2024-2026.
 
-Je recherche un CDI en actuariat à partir de septembre 2027.
 
 ### Projets
 
