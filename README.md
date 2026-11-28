@@ -1,7 +1,6 @@
 ## Yacoubou KOUMAI
 
-Actuaire en formation, en M2 à l'ISFA (Lyon) et en alternance chez Groupama, où je travaille sur la
-validation du modèle interne Solvabilité 2 (risque de réserve).
+Actuaire en formation, en M2 à l'ISFA (Lyon).
 
 Master IMSA (ingénierie mathématique et sciences actuarielles), major de promotion. Alternance
 précédente : Groupe Pasteur Mutualité, Direction Actuariat (IARD, responsabilité civile médicale),
