@@ -1,10 +1,11 @@
 name: Réveil des applications Streamlit
 
 # Streamlit Community Cloud met une application en veille après 12 heures sans
-# visite : une visite toutes les 6 heures la garde disponible.
+# visite. GitHub retarde souvent les tâches programmées : une visite prévue
+# toutes les 2 heures garde une marge suffisante.
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "23 */2 * * *"
   workflow_dispatch:
 
 permissions:
